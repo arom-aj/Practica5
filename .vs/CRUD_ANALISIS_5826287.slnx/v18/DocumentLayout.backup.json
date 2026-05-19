@@ -11,7 +11,7 @@
       "RelativeMoniker": "D:0:0:{2C29A739-282B-4AC5-93A0-8CBD3E7C27BF}|CRUD_ANALISIS_5826287\\CRUD_ANALISIS_5826287.csproj|solutionrelative:crud_analisis_5826287\\producto.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2C29A739-282B-4AC5-93A0-8CBD3E7C27BF}|CRUD_ANALISIS_5826287\\CRUD_ANALISIS_5826287.csproj|c:\\users\\aar\u00F3n\\documents\\3a\u00F1o\\prof.arcides\\practica 5\\crud_analisis_5826287\\crud_analisis_5826287\\empleado.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "AbsoluteMoniker": "D:0:0:{2C29A739-282B-4AC5-93A0-8CBD3E7C27BF}|CRUD_ANALISIS_5826287\\CRUD_ANALISIS_5826287.csproj|C:\\Users\\Aar\u00F3n\\Documents\\3A\u00F1o\\Prof.Arcides\\Practica 5\\CRUD_ANALISIS_5826287\\crud_analisis_5826287\\empleado.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{2C29A739-282B-4AC5-93A0-8CBD3E7C27BF}|CRUD_ANALISIS_5826287\\CRUD_ANALISIS_5826287.csproj|solutionrelative:crud_analisis_5826287\\empleado.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
@@ -52,7 +52,7 @@
               "RelativeDocumentMoniker": "CRUD_ANALISIS_5826287\\Empleado.aspx.cs",
               "ToolTip": "C:\\Users\\Aar\u00F3n\\Documents\\3A\u00F1o\\Prof.Arcides\\Practica 5\\CRUD_ANALISIS_5826287\\CRUD_ANALISIS_5826287\\Empleado.aspx.cs",
               "RelativeToolTip": "CRUD_ANALISIS_5826287\\Empleado.aspx.cs",
-              "ViewState": "AgIAAD4AAAAAAAAAAAAYwEgAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAkwFEAAACAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-19T13:57:00.996Z",
               "EditorCaption": ""
@@ -67,8 +67,7 @@
               "RelativeToolTip": "CRUD_ANALISIS_5826287\\Empleado.aspx",
               "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2026-05-17T23:56:45.959Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-17T23:56:45.959Z"
             },
             {
               "$type": "Document",
@@ -80,8 +79,7 @@
               "RelativeToolTip": "CRUD_ANALISIS_5826287\\Producto.aspx.cs",
               "ViewState": "AgIAAFEAAAAAAAAAAAAgwGcAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-18T01:16:23.492Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-18T01:16:23.492Z"
             },
             {
               "$type": "Document",
@@ -93,8 +91,7 @@
               "RelativeToolTip": "CRUD_ANALISIS_5826287\\Producto.aspx",
               "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2026-05-17T23:56:30.518Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-17T23:56:30.518Z"
             },
             {
               "$type": "Document",
@@ -106,8 +103,7 @@
               "RelativeToolTip": "CRUD_ANALISIS_5826287\\WebForm1.aspx.cs",
               "ViewState": "AgIAAAcAAAAAAAAAAAAUwBgAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-17T23:23:03.476Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-17T23:23:03.476Z"
             },
             {
               "$type": "Document",
@@ -119,8 +115,7 @@
               "RelativeToolTip": "CRUD_ANALISIS_5826287\\WebForm1.aspx",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2026-05-17T23:18:47.397Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-17T23:18:47.397Z"
             }
           ]
         }
